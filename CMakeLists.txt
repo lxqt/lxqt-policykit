@@ -25,9 +25,9 @@ set(POLKIT_AGENT_BINARY_DIR "${CMAKE_INSTALL_BINDIR}" CACHE FILEPATH "Directory 
 set(LXQT_MINIMUM_VERSION "2.5.0")
 set(QT_MINIMUM_VERSION "6.10.0")
 
+find_package(lxqt ${LXQT_MINIMUM_VERSION} REQUIRED)
 find_package(Qt6  ${QT_MINIMUM_VERSION} COMPONENTS REQUIRED LinguistTools)
 find_package(Qt6Widgets ${QT_MINIMUM_VERSION} REQUIRED)
-find_package(lxqt ${LXQT_MINIMUM_VERSION} REQUIRED)
 find_package(PolkitQt6-1 REQUIRED)
 message(STATUS "Building with Qt${Qt6Core_VERSION}")
 
@@ -38,9 +38,6 @@ set(LXQT_POLKITAGENT_VERSION ${LXQT_MAJOR_VERSION}.${LXQT_MINOR_VERSION}.${LXQT_
 add_definitions(
     "-DLXQT_POLKITAGENT_VERSION=\"${LXQT_POLKITAGENT_VERSION}\""
 )
-
-include(LXQtPreventInSourceBuilds)
-include(LXQtCompilerSettings NO_POLICY_SCOPE)
 
 message(STATUS "PolkitQt-1: ${POLKITQT-1_VERSION_STRING}")
 message(STATUS "   install: ${POLKITQT-1_INSTALL_DIR}")
