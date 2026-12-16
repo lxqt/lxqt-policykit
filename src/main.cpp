@@ -27,8 +27,6 @@
 
 #include <LXQt/Application>
 
-#include <glib-object.h>
-
 #include <XdgIcon>
 #include <LXQt/Settings>
 #include <QCommandLineParser>
@@ -37,10 +35,6 @@
 
 int main(int argc, char *argv[])
 {
-#if !GLIB_CHECK_VERSION(2, 36, 0)
-    g_type_init();
-#endif
-
     LXQt::Application app(argc, argv);
     app.setQuitOnLastWindowClosed(false);
 
