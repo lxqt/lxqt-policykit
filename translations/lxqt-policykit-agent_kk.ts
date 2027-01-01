@@ -12,7 +12,7 @@
     <message>
         <location filename="../src/policykitagent.cpp" line="83"/>
         <source>Another authentication is in progress. Please try again later.</source>
-        <translation>Ағымдағы уақытта басқа аутентификация орындалып жатыр. Кейінірек қайталап көріңіз.</translation>
+        <translation>Басқа аутентификация жүріп жатыр. Кейінірек қайталап көріңіз.</translation>
     </message>
     <message>
         <location filename="../src/policykitagent.cpp" line="174"/>
@@ -40,7 +40,7 @@
     <message>
         <location filename="../src/policykitagentgui.ui" line="55"/>
         <source>Identity:</source>
-        <translation>Идентификация:</translation>
+        <translation>Пайдаланушы:</translation>
     </message>
     <message>
         <location filename="../src/policykitagentgui.ui" line="65"/>
